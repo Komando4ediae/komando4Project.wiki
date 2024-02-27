@@ -5,9 +5,9 @@ Weather forecasts typically include information about atmospheric variables such
 
 For our weather forecast, we only require the indicators that notably influence climbing, and the measures we will use to express them. These are:
 
-* Temperature: temperature will be expressed in degrees Celsius.
-* Humidity: the amount of water vapor in the air will be provided in grams per cubic meter.
-* Wind: wind speed will be in kilometers per hour.
-* Precipitation: primarily rainfall, will be in millimeters.
+* **Temperature**: temperature will be expressed in degrees Celsius.
+* **Humidity**: the amount of water vapor in the air will be provided in grams per cubic meter.
+* **Wind**: wind speed will be in kilometers per hour.
+* **Precipitation**: primarily rainfall, will be in millimeters.
 
 The weather forecast will be for the selected day and location.
