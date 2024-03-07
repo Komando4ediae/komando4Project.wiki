@@ -21,21 +21,13 @@ The application will use a color-coded system inspired by traffic lights to dete
 ### Weather Data Source
 To obtain weather data, the application will utilize the Meteoblue API.
 
-## Project Structure
+### Project Structure
 
-The project structure consists of the following components:
-
-1. **lib/location.js**: This file contains the JavaScript class `Location`, which represents a geographical location defined by longitude and latitude coordinates. This class is responsible for creating instances of locations with specific coordinates.
-
-2. **src/constants/optimalConditions.js**: This file exports an object `optimalConditions`, which defines the optimal environmental conditions required for climbing sessions. It includes temperature, humidity, wind speed, and precipitation thresholds.
-
-3. **src/constants/forecast.js**: This file defines a sample data object `forecast` representing environmental conditions such as temperature, humidity, wind speed, and precipitation. This data model is used as input to the application's functionality to determine climbing session viability.
-
-## Choice of JavaScript
+### Choice of JavaScript
 
 JavaScript was chosen as the primary programming language for its versatility, as it allows us to develop both frontend and backend components of the web application using a single language. Additionally, JavaScript has a vast ecosystem of libraries and frameworks that facilitate web development, making it an ideal choice for this project.
 
-## Class Responsibility
+### Class Responsibility
 
 The `Location` class is responsible for encapsulating geographical location data, specifically longitude and latitude coordinates. It provides a clean and structured way to represent location information within the application. This design choice enhances code readability and maintainability, as it separates location-related functionality into a dedicated class.
 
