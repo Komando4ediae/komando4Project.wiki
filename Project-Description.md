@@ -46,19 +46,19 @@ locationsByName (type Location[]): An array of locations for the climbing crags.
 forecastsByLocationName (type Forecast[]): An array of forecasts for the locations.
 country (type String): The country of the climbing crag locations.
 - **Forecast**
-Description: This class represents a weather forecast. It contains information about the temperature, humidity, wind speed, and precipitation amount.
+This class represents a weather forecast. It contains information about the temperature, humidity, wind speed, and precipitation amount.
 Fields:
 temperatureCelsius (type number): The temperature in Celsius.
 humidityPercentage (type number): The humidity percentage.
 windSpeed (type number): The wind speed in km/h.
 precipitationAmount (type number): The precipitation amount in mm.
 - **Location**
-Description: This class represents a geographical location defined by longitude and latitude. It stores the longitude and latitude coordinates of a location.
+This class represents a geographical location defined by longitude and latitude. It stores the longitude and latitude coordinates of a location.
 Fields:
 longitude (type number): The longitude of the location.
 latitude (type number): The latitude of the location.
 - **optimalConditions**
-Description: This object represents optimal weather conditions. It provides predefined ranges for temperature, humidity, wind speed, and precipitation amount that are considered optimal for certain activities or purposes.
+This object represents optimal weather conditions. It provides predefined ranges for temperature, humidity, wind speed, and precipitation amount that are considered optimal for certain activities or purposes.
 Properties:
 temperatureCelsius (type object): Object containing minimum and maximum temperature in Celsius.
 humidityPercentage (type object): Object containing minimum and maximum humidity percentage.
