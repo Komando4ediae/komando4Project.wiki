@@ -39,26 +39,25 @@ JavaScript was chosen as the primary programming language for its versatility, a
 
 ### Class Responsibility
 
-Class Descriptions
-CountryClimbingCragForecast
-Description: This class represents a storage for country climbing crag forecasts. It stores information about the locations of climbing crags, corresponding forecasts, and the country where the crags are located.
-Fields:
+- *CountryClimbingCragForecast*
+This class represents a storage for country climbing crag forecasts. It stores information about the locations of climbing crags, corresponding forecasts, and the country where the crags are located.
+*Fields*:
 locationsByName (type Location[]): An array of locations for the climbing crags.
 forecastsByLocationName (type Forecast[]): An array of forecasts for the locations.
 country (type String): The country of the climbing crag locations.
-Forecast
+- *Forecast*
 Description: This class represents a weather forecast. It contains information about the temperature, humidity, wind speed, and precipitation amount.
 Fields:
 temperatureCelsius (type number): The temperature in Celsius.
 humidityPercentage (type number): The humidity percentage.
 windSpeed (type number): The wind speed in km/h.
 precipitationAmount (type number): The precipitation amount in mm.
-Location
+- *Location*
 Description: This class represents a geographical location defined by longitude and latitude. It stores the longitude and latitude coordinates of a location.
 Fields:
 longitude (type number): The longitude of the location.
 latitude (type number): The latitude of the location.
-optimalConditions
+- *optimalConditions*
 Description: This object represents optimal weather conditions. It provides predefined ranges for temperature, humidity, wind speed, and precipitation amount that are considered optimal for certain activities or purposes.
 Properties:
 temperatureCelsius (type object): Object containing minimum and maximum temperature in Celsius.
