@@ -25,7 +25,7 @@ To obtain weather data, the application will utilize the Meteoblue API.
 
 [lib/:](https://github.com/Komando4ediae/komando4Project/tree/main/lib) This folder contains all classes necessary for the application.
 
-lib/country-climbing-crag-forecast.js:((https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js)) This file contains the CountryClimbingCragForecast class, which represents a storage for country climbing crag forecasts.
+[lib/country-climbing-crag-forecast.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js) This file contains the CountryClimbingCragForecast class, which represents a storage for country climbing crag forecasts.
 
 forecast.js: This file contains the Forecast class, representing a weather forecast.
 
