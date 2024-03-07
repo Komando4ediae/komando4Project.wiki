@@ -23,6 +23,8 @@ To obtain weather data, the application will utilize the Meteoblue API.
 
 ### Project Structure
 
+[lib/:](https://github.com/Komando4ediae/komando4Project/tree/main/lib) This folder contains all classes necessary for the application.
+
 ### Choice of JavaScript
 
 JavaScript was chosen as the primary programming language for its versatility, as it allows us to develop both frontend and backend components of the web application using a single language. Additionally, JavaScript has a vast ecosystem of libraries and frameworks that facilitate web development, making it an ideal choice for this project.
