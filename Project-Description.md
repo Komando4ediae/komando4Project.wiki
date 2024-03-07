@@ -1,6 +1,6 @@
 The project aims to develop a web application for rock climbing enthusiasts that assesses weather conditions and provides users with a Color-Coded Viability Indicator to determine the feasibility of climbing on specific days and locations.
 
-### Weather Conditions Required
+## Weather Conditions Required
 
 The following  weather conditions are required to consider a climbing session feasible:
 
@@ -9,19 +9,19 @@ The following  weather conditions are required to consider a climbing session fe
 3. **Humidity Level**: Humidity should be below 60%.
 4. **Previous Day Forecast**: Users prefer to have access to the previous day's forecast.
 
-### Specific Requirements for Different Rock Types
+## Specific Requirements for Different Rock Types
 
 - **Granite or Limestone**: Besides the general requirements, minimal rain, early morning winds, absence of fog, and low humidity are preferred.
 - **Sandstone**: In addition to the general requirements, complete absence of rain, fog, and low humidity are necessary.
 
-### Color-Coded Viability Indicator
+## Color-Coded Viability Indicator
 
 The application will use a color-coded system inspired by traffic lights to determine the viability of climbing sessions based on the provided data.
 
-### Weather Data Source
+## Weather Data Source
 To obtain weather data, the application will utilize the Meteoblue API.
 
-### Project Structure
+## Project Structure
 
 [lib/:](https://github.com/Komando4ediae/komando4Project/tree/main/lib) This folder contains all classes necessary for the application.
 
@@ -33,11 +33,11 @@ To obtain weather data, the application will utilize the Meteoblue API.
 
 [lib/optimal-conditions.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js) This file contains the optimalConditions object, representing optimal weather conditions.
 
-### Choice of JavaScript
+## Choice of JavaScript
 
 JavaScript was chosen as the primary programming language for its versatility, as it allows us to develop both frontend and backend components of the web application using a single language. Additionally, JavaScript has a vast ecosystem of libraries and frameworks that facilitate web development, making it an ideal choice for this project.
 
-### Class Responsibility
+## Class Responsibility
 
 - **CountryClimbingCragForecast**
 This class represents a storage for country climbing crag forecasts. It stores information about the locations of climbing crags, corresponding forecasts, and the country where the crags are located.
