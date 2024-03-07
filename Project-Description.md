@@ -25,6 +25,14 @@ To obtain weather data, the application will utilize the Meteoblue API.
 
 [lib/:](https://github.com/Komando4ediae/komando4Project/tree/main/lib) This folder contains all classes necessary for the application.
 
+lib/country-climbing-crag-forecast.js:((https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js)) This file contains the CountryClimbingCragForecast class, which represents a storage for country climbing crag forecasts.
+
+forecast.js: This file contains the Forecast class, representing a weather forecast.
+
+location.js: This file contains the Location class, representing a geographical location defined by longitude and latitude.
+
+optimal-conditions.js: This file contains the optimalConditions object, representing optimal weather conditions.
+
 ### Choice of JavaScript
 
 JavaScript was chosen as the primary programming language for its versatility, as it allows us to develop both frontend and backend components of the web application using a single language. Additionally, JavaScript has a vast ecosystem of libraries and frameworks that facilitate web development, making it an ideal choice for this project.
