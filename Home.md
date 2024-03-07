@@ -5,4 +5,4 @@ Welcome to the komando4Project wiki!
 
 ## The project is organized as follows:
 
-[lib/:](https://github.com/Komando4ediae/komando4Project/tree/main/lib) This folder contains the source code of the project, including classes, modules, and other necessary files for the application to run.
+[lib/:](https://github.com/Komando4ediae/komando4Project/tree/main/lib) This folder contains all classes necessary for the application.
