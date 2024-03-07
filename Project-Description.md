@@ -27,9 +27,9 @@ To obtain weather data, the application will utilize the Meteoblue API.
 
 [lib/country-climbing-crag-forecast.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js) This file contains the CountryClimbingCragForecast class, which represents a storage for country climbing crag forecasts.
 
-[lib/country-climbing-crag-forecast.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js)forecast.js: This file contains the Forecast class, representing a weather forecast.
+[lib/forecast.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js) This file contains the Forecast class, representing a weather forecast.
 
-[lib/country-climbing-crag-forecast.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js)location.js: This file contains the Location class, representing a geographical location defined by longitude and latitude.
+[lib/location.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js) This file contains the Location class, representing a geographical location defined by longitude and latitude.
 
 [lib/optimal-conditions.js](https://github.com/Komando4ediae/komando4Project/tree/main/lib/country-climbing-crag-forecast.js) This file contains the optimalConditions object, representing optimal weather conditions.
 
